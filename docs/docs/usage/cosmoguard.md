@@ -4,14 +4,14 @@
 
 `Cosmopilot` integrates with CosmoGuard **v6.1.2** and deploys it as a **standalone clustered StatefulSet** that sits in front of your node(s), rather than as a sidecar container inside the node pod.
 
-## Upgrading to CosmoGuard 6.1.2
+## Upgrading from operator v6.0.0 (CosmoGuard 6.1.1 to 6.1.2)
 
 Upgrading from operator v6.0.0 changes the default guard image from 6.1.1 to 6.1.2,
 which fixes rate-limited requests being denied under lock contention in cluster mode
 ([cosmoguard#178](https://github.com/voluzi/cosmoguard/issues/178)). Defaulted guard
 StatefulSets roll once as they reconcile; no rules-file change is required.
 
-## Upgrading to CosmoGuard 6.1
+## Upgrading from operator v5.1.0 (CosmoGuard 5.0.0 to 6.1.2)
 
 Upgrading from operator v5.1.0 changes the default guard image from 5.0.0 to 6.1.2
 and the per-replica resources from 200m CPU / 250Mi memory to **500m CPU / 500Mi
