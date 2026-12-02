@@ -31,7 +31,7 @@ const config: Config = {
           routeBasePath: '/',
           sidebarPath: './sidebars.ts',
           editUrl: 'https://github.com/voluzi/cosmopilot/tree/main/docs/',
-          lastVersion: '6.0.0',
+          lastVersion: '6.0.1',
           versions: {
             current: {
               label: 'Next',
