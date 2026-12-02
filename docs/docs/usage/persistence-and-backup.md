@@ -590,7 +590,7 @@ application image; changing the source only takes effect when the volume is recr
 `persistence.snapshots.exportTarball.protocol: source-v1` selects the native S3
 protocol with Secret credentials. Omitted protocol and `legacy` preserve the legacy
 export lifecycle. Native GCS and cloud ServiceAccount/ambient authentication are
-not supported. The stable default exporter image is `ghcr.io/voluzi/dataexporter:2.3.1`.
+not supported. The stable default exporter image is `ghcr.io/voluzi/dataexporter:2.3.2`.
 Version 2.3.0 introduced the native commands. An image older than 2.3.0 selected
 through `dataExporterImage` fails on the native command instead of uploading through
 the legacy path.
